@@ -1,0 +1,63 @@
+@import "tailwindcss";
+
+@theme {
+  --color-primary: #22348F;
+  --color-primary-2: #3B54C4;
+  --color-primary-deep: #161F5C;
+  --color-teal: #0EA394;
+  --color-teal-bg: #E4F6F3;
+  --color-orange: #F2790F;
+  --color-orange-bg: #FDEEE0;
+  --color-bg: #F3F5F9;
+  --color-card: #FFFFFF;
+  --color-border: #E7E9F1;
+  --color-text: #131A33;
+  --color-muted: #68708C;
+  --color-faint: #9AA2BC;
+  --color-success: #17A567;
+  --color-success-bg: #E8F8EF;
+  --color-danger: #DE4A45;
+  --color-danger-bg: #FCEAE9;
+  --radius-radius: 16px;
+  --radius-radius-sm: 10px;
+  --font-family-display: "Plus Jakarta Sans", sans-serif;
+  --font-family-sans: "Inter", sans-serif;
+  --font-family-mono: "JetBrains Mono", monospace;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+  background: var(--color-bg);
+  color: var(--color-text);
+  font-family: var(--font-family-sans);
+  -webkit-font-smoothing: antialiased;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+h1,
+h2,
+h3,
+h4,
+.display {
+  font-family: var(--font-family-display);
+  font-weight: 700;
+  margin: 0;
+  letter-spacing: -0.01em;
+}
+
+.mono {
+  font-family: var(--font-family-mono);
+}
+
+a {
+  color: inherit;
+}
+
+::selection {
+  background: var(--color-orange-bg);
+}
