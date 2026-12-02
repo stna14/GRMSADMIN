@@ -16,7 +16,7 @@ export default function AuthLayout({ children }: { children: ReactNode }) {
             />
           </svg>
           <div className="font-display font-extrabold text-base">
-            DRMS
+            GRMS
             <small className="block font-mono text-orange text-[9px] tracking-[0.12em] font-semibold">
               ADMIN PORTAL
             </small>
@@ -58,7 +58,7 @@ export default function AuthLayout({ children }: { children: ReactNode }) {
           </div>
         </div>
         <div className="font-mono text-[10px] text-[#8892C4]">
-          © 2026 DRMS ADMIN PORTAL — RECRUITMENT AGENCY ACCESS
+          © 2026 GRMS ADMIN PORTAL — RECRUITMENT AGENCY ACCESS
         </div>
       </div>
       <div className="flex items-center justify-center p-8 bg-bg">

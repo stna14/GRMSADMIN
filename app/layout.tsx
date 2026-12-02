@@ -2,8 +2,8 @@ import type { Metadata } from "next";
 import "./globals.css";
 
 export const metadata: Metadata = {
-  title: "DRMS — Admin Portal",
-  description: "Admin portal for DRMS recruitment management",
+  title: "GRMS — Admin Portal",
+  description: "Admin portal for GRMS recruitment management",
 };
 
 export default function RootLayout({

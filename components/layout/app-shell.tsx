@@ -110,7 +110,7 @@ export default function AppShell({ children }: { children: React.ReactNode }) {
             />
           </svg>
           <div className="word font-display text-base font-extrabold">
-            DRMS
+            GRMS
             <small className="block font-mono text-orange text-[9px] tracking-[0.12em] font-semibold">
               ADMIN PORTAL
             </small>
